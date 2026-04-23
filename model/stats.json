@@ -1,0 +1,73 @@
+{
+  "total_incidents": 14133,
+  "avg_loss_M": 9.4939,
+  "max_loss_M": 59.267,
+  "top_attack": "Other",
+  "top_industry": "Finance",
+  "top_country": "USA",
+  "attack_dist": {
+    "Other": 11442,
+    "SQL Injection": 1006,
+    "Privilege Escalation": 283,
+    "Phishing": 250,
+    "Malware": 188,
+    "APT": 170,
+    "Supply Chain Attack": 143,
+    "XSS": 127,
+    "MitM": 104,
+    "Cloud Attack": 103,
+    "DDoS": 91,
+    "Brute Force": 84,
+    "Ransomware": 57,
+    "Insider Threat": 44,
+    "Zero-Day Exploit": 31,
+    "IoT Attack": 10
+  },
+  "industry_loss": {
+    "Education": 6.6474,
+    "Energy": 8.3292,
+    "Finance": 10.6971,
+    "Government": 8.335,
+    "Healthcare": 17.4002,
+    "Manufacturing": 7.7441,
+    "Retail": 6.4098,
+    "Technology": 9.4071,
+    "Telecom": 7.0745,
+    "Transportation": 7.3164
+  },
+  "year_attacks": {
+    "2019": 708,
+    "2020": 1148,
+    "2021": 1705,
+    "2022": 2622,
+    "2023": 3083,
+    "2024": 2825,
+    "2025": 2042
+  },
+  "source_dist": {
+    "External": 9415,
+    "Internal": 2616,
+    "State-Sponsored": 2102
+  },
+  "severity_dist": {
+    "High": 8133,
+    "Critical": 4653,
+    "Medium": 1347
+  },
+  "country_loss": {
+    "Australia": 9.4819,
+    "Brazil": 9.2131,
+    "Canada": 9.3664,
+    "China": 9.383,
+    "France": 9.4696,
+    "Germany": 9.5715,
+    "India": 9.5258,
+    "Japan": 9.6418,
+    "Netherlands": 9.755,
+    "Russia": 9.636,
+    "South Korea": 9.3545,
+    "UAE": 9.0338,
+    "UK": 9.46,
+    "USA": 9.5676
+  }
+}

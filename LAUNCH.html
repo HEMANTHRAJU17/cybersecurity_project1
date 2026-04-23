@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CyberShield AI — Launch Guide</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0a0e1a;
+    font-family: 'Segoe UI', sans-serif;
+    color: #e2e8f0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .container { max-width: 780px; width: 100%; }
+  h1 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #38bdf8, #818cf8, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 6px;
+  }
+  .subtitle { text-align: center; color: #64748b; margin-bottom: 28px; font-size: .9rem; }
+  .step {
+    background: #020817;
+    border: 1.5px solid #1e3a5f;
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    transition: border-color .3s;
+  }
+  .step:hover { border-color: #38bdf8; }
+  .step-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .step-num {
+    background: linear-gradient(135deg, #0ea5e9, #6366f1);
+    color: white;
+    width: 30px; height: 30px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 1rem;
+    flex-shrink: 0;
+  }
+  .step-title { color: #38bdf8; font-weight: 700; font-size: 1rem; }
+  .cmd-box {
+    background: #000;
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-family: 'Courier New', monospace;
+    font-size: .95rem;
+    color: #4ade80;
+    border: 1px solid rgba(74,222,128,.25);
+    position: relative;
+    word-break: break-all;
+  }
+  .cmd-box.purple { color: #c084fc; border-color: rgba(192,132,252,.25); }
+  .copy-btn {
+    position: absolute;
+    top: 8px; right: 8px;
+    background: linear-gradient(135deg, #0ea5e9, #6366f1);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: .78rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity .2s;
+  }
+  .copy-btn:hover { opacity: .85; }
+  .copy-btn.copied { background: #22c55e; }
+  .note { color: #64748b; font-size: .82rem; margin-top: 10px; }
+  .easy-box {
+    background: rgba(34,197,94,.07);
+    border: 2px solid #22c55e;
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-top: 20px;
+    text-align: center;
+  }
+  .easy-box h3 { color: #4ade80; font-size: 1.1rem; margin-bottom: 8px; }
+  .easy-box p { color: #94a3b8; font-size: .9rem; line-height: 1.7; }
+  .easy-box code {
+    background: #1e3a5f;
+    color: #38bdf8;
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: .9rem;
+  }
+  .error-box {
+    background: rgba(220,38,38,.08);
+    border: 1px solid rgba(220,38,38,.3);
+    border-left: 4px solid #ef4444;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+  }
+  .error-box h3 { color: #f87171; font-size: .95rem; margin-bottom: 6px; }
+  .error-box p { color: #94a3b8; font-size: .85rem; line-height: 1.6; }
+  .badge {
+    display: inline-block;
+    background: rgba(34,197,94,.15);
+    color: #4ade80;
+    border: 1px solid rgba(34,197,94,.3);
+    border-radius: 50px;
+    padding: 3px 12px;
+    font-size: .78rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div style="text-align:center; margin-bottom:20px;">
+    <div style="font-size:2.5rem; margin-bottom:8px;">🛡️</div>
+    <h1>CyberShield AI — Launch Guide</h1>
+    <p class="subtitle">All files are ready ✅ — Follow the steps below in VS Code Terminal</p>
+    <span class="badge">✅ All errors have been fixed in the latest app.py</span>
+  </div>
+
+  <div class="error-box">
+    <h3>⚠️ Why it was failing before:</h3>
+    <p>The model <code style="color:#f87171;background:#1a1a2e;padding:2px 6px;border-radius:4px;">.pkl</code> files were trained on Linux and were incompatible with your Windows Python version. The new <strong style="color:white">app.py</strong> now automatically trains fresh models on your own machine on first run — no more errors!</p>
+  </div>
+
+  <div class="step">
+    <div class="step-header">
+      <div class="step-num">1</div>
+      <span class="step-title">Open VS Code Terminal</span>
+    </div>
+    <p style="color:#94a3b8; font-size:.9rem;">In VS Code, press <kbd style="background:#1e3a5f;color:#38bdf8;padding:3px 10px;border-radius:5px;font-family:monospace;">Ctrl</kbd> + <kbd style="background:#1e3a5f;color:#38bdf8;padding:3px 10px;border-radius:5px;font-family:monospace;">` (backtick)</kbd> to open the integrated terminal</p>
+  </div>
+
+  <div class="step">
+    <div class="step-header">
+      <div class="step-num">2</div>
+      <span class="step-title">Navigate to the project folder</span>
+    </div>
+    <div class="cmd-box" id="cmd1">
+      cd C:\Users\heman\Downloads\CyberSecurity_Project
+      <button class="copy-btn" onclick="copyCmd('cmd1', this)">Copy</button>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-header">
+      <div class="step-num">3</div>
+      <span class="step-title">Install all required libraries</span>
+    </div>
+    <div class="cmd-box" id="cmd2">
+      python -m pip install pandas numpy scikit-learn streamlit plotly joblib
+      <button class="copy-btn" onclick="copyCmd('cmd2', this)">Copy</button>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-header">
+      <div class="step-num">4</div>
+      <span class="step-title" style="color:#c084fc;">Launch CyberShield AI 🚀</span>
+    </div>
+    <div class="cmd-box purple" id="cmd3">
+      python -m streamlit run app.py
+      <button class="copy-btn" onclick="copyCmd('cmd3', this)">Copy</button>
+    </div>
+    <p class="note">⏳ First run trains the AI models on your machine — takes about 60 seconds, then your browser opens automatically at <strong style="color:#38bdf8">http://localhost:8501</strong></p>
+  </div>
+
+  <div class="easy-box">
+    <h3>💡 EVEN EASIER — No Terminal Needed!</h3>
+    <p>
+      Open <strong style="color:white">File Explorer</strong> → go to
+      <code>Downloads</code> →
+      <code>CyberSecurity_Project</code> →<br>
+      <strong style="color:#4ade80; font-size:1rem;">Double-click <code>RUN_APP.bat</code></strong><br><br>
+      It automatically installs all libraries and launches the app in your browser!
+    </p>
+  </div>
+
+</div>
+
+<script>
+function copyCmd(id, btn) {
+  const el = document.getElementById(id);
+  // Get text content, trimming whitespace
+  const text = el.childNodes[0].textContent.trim();
+  navigator.clipboard.writeText(text).then(() => {
+    btn.textContent = '✓ Copied!';
+    btn.classList.add('copied');
+    setTimeout(() => {
+      btn.textContent = 'Copy';
+      btn.classList.remove('copied');
+    }, 2000);
+  });
+}
+</script>
+</body>
+</html>

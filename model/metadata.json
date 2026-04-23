@@ -1,0 +1,93 @@
+{
+  "reg_feature_cols": [
+    "Country_enc",
+    "Industry_enc",
+    "Year",
+    "Users_Affected",
+    "Attack_Source_enc",
+    "Attack_Type_enc",
+    "Severity_enc"
+  ],
+  "clf_feature_cols": [
+    "Country_enc",
+    "Industry_enc",
+    "Year",
+    "Users_Affected",
+    "Attack_Source_enc",
+    "Financial_Loss_M",
+    "Severity_enc"
+  ],
+  "categorical_cols": [
+    "Country",
+    "Industry",
+    "Attack_Source",
+    "Attack_Type",
+    "Severity"
+  ],
+  "attack_types": [
+    "APT",
+    "Brute Force",
+    "Cloud Attack",
+    "DDoS",
+    "Insider Threat",
+    "IoT Attack",
+    "Malware",
+    "MitM",
+    "Other",
+    "Phishing",
+    "Privilege Escalation",
+    "Ransomware",
+    "SQL Injection",
+    "Supply Chain Attack",
+    "XSS",
+    "Zero-Day Exploit"
+  ],
+  "industries": [
+    "Education",
+    "Energy",
+    "Finance",
+    "Government",
+    "Healthcare",
+    "Manufacturing",
+    "Retail",
+    "Technology",
+    "Telecom",
+    "Transportation"
+  ],
+  "countries": [
+    "Australia",
+    "Brazil",
+    "Canada",
+    "China",
+    "France",
+    "Germany",
+    "India",
+    "Japan",
+    "Netherlands",
+    "Russia",
+    "South Korea",
+    "UAE",
+    "UK",
+    "USA"
+  ],
+  "attack_sources": [
+    "External",
+    "Internal",
+    "State-Sponsored"
+  ],
+  "severities": [
+    "Critical",
+    "High",
+    "Medium"
+  ],
+  "metrics": {
+    "regression": {
+      "MAE": 1.4771,
+      "RMSE": 2.3466,
+      "R2": 0.7703
+    },
+    "classification": {
+      "accuracy": 83.55
+    }
+  }
+}
